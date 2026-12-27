@@ -133,3 +133,11 @@
 - 抖音小站：task `7723983035657440063` 仍处理成功/已投稿（0.0.1），无新增驳回或异常。
 - TapTap Play、Cloudflare Pages（gaishixiaoji.funkygod.vip）、GitHub 均 HTTP 200。
 - TapTap 开发者平台：app `1222025` 版本 `V-20261227` 仍 `draft`「未发布」（商店页 404），先前因账号级首次发布额度（滚动 168 小时最多首次发布 10 款）被拒，待额度恢复后重提。
+
+### 2026-12-28 07:30（北京时间）回查
+
+- 小红书小工具：appId `6b31278afae1a5001592cc7b` v1.0.0 `status=1`「审核中」，`rejectReason` 为空。
+- 抖音小站：task `7723983035657440063`（app `ttd542a3ff4a6ad4a221`）仍处理成功/已投稿（`publish_status=2`）。
+- TapTap 开发者平台：app `1222025` 版本 `V-20261227`（version_id `1611033`）仍 `draft`「未发布」；再次 `submit-review --yes` 被拒 422「发布额度不足：滚动 168 小时最多首次发布 10 款」，`log_id=f1bb0487-405e-4b29-84ba-9d8244df4d4e`（预检 `precheck passed`、`blockers=[]`，仅余额度限制；未修改资料）。待额度恢复后重提。
+- https://gaishixiaoji.funkygod.vip/ 、https://play.taptap.com/p/w2fjgf-gaishi-xiaoji 、https://github.com/FunkyGod/gaishi-xiaoji 均 HTTP 200。
+- 现有调度（周末 ee784eb5… / 工作日夜间 14bd16c0…）已包含《盖世小鸡》条目，继续跟踪。
