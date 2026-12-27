@@ -1,0 +1,121 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "checks": [
+    {
+      "name": "10 rounds: spawn cap, fury, restart and GPU resource counts",
+      "detail": {
+        "warm": {
+          "calls": 412,
+          "triangles": 67864,
+          "points": 0,
+          "geometries": 176,
+          "textures": 15,
+          "programs": 20
+        },
+        "last": {
+          "calls": 373,
+          "triangles": 64336,
+          "points": 0,
+          "geometries": 176,
+          "textures": 15,
+          "programs": 20
+        }
+      }
+    },
+    {
+      "name": "background event pauses the timer; resume continues it"
+    },
+    {
+      "name": "landscape guidance and return to portrait"
+    },
+    {
+      "name": "nested deployment loads scripts, styles, art and third-party notice"
+    },
+    {
+      "name": "blocked storage and unavailable audio do not block gameplay"
+    }
+  ],
+  "errors": [],
+  "memory": [
+    {
+      "calls": 374,
+      "triangles": 64338,
+      "points": 0,
+      "geometries": 96,
+      "textures": 5,
+      "programs": 19
+    },
+    {
+      "calls": 412,
+      "triangles": 67864,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 374,
+      "triangles": 64338,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    },
+    {
+      "calls": 373,
+      "triangles": 64336,
+      "points": 0,
+      "geometries": 176,
+      "textures": 15,
+      "programs": 20
+    }
+  ]
+}

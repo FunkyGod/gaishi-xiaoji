@@ -1,0 +1,812 @@
+{
+  "seedCount": 32,
+  "results": [
+    {
+      "profile": "idle",
+      "games": 32,
+      "minAlive": 1,
+      "maxAlive": 1,
+      "avgAlive": 1,
+      "guardianGames": 32,
+      "foregroundSpawnRate": 0.456,
+      "runs": [
+        {
+          "seed": 1,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 2,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 3,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 4,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 5,
+          "alive": 1,
+          "score": 25,
+          "guardians": 1,
+          "lowerLandings": 14,
+          "spawns": 30
+        },
+        {
+          "seed": 6,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 14,
+          "spawns": 28
+        },
+        {
+          "seed": 7,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 8,
+          "alive": 1,
+          "score": 10,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 29
+        },
+        {
+          "seed": 9,
+          "alive": 1,
+          "score": 35,
+          "guardians": 1,
+          "lowerLandings": 14,
+          "spawns": 30
+        },
+        {
+          "seed": 10,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 11,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 12,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 13,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 14,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 15,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 16,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 17,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 18,
+          "alive": 1,
+          "score": 20,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 29
+        },
+        {
+          "seed": 19,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 20,
+          "alive": 1,
+          "score": 10,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 29
+        },
+        {
+          "seed": 21,
+          "alive": 1,
+          "score": 15,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 29
+        },
+        {
+          "seed": 22,
+          "alive": 1,
+          "score": 10,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 29
+        },
+        {
+          "seed": 23,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 24,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 25,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 14,
+          "spawns": 28
+        },
+        {
+          "seed": 26,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 27,
+          "alive": 1,
+          "score": 50,
+          "guardians": 1,
+          "lowerLandings": 15,
+          "spawns": 30
+        },
+        {
+          "seed": 28,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 29,
+          "alive": 1,
+          "score": 15,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 29
+        },
+        {
+          "seed": 30,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 12,
+          "spawns": 28
+        },
+        {
+          "seed": 31,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        },
+        {
+          "seed": 32,
+          "alive": 1,
+          "score": 0,
+          "guardians": 1,
+          "lowerLandings": 13,
+          "spawns": 28
+        }
+      ]
+    },
+    {
+      "profile": "slow",
+      "games": 32,
+      "minAlive": 1,
+      "maxAlive": 5,
+      "avgAlive": 3.31,
+      "guardianGames": 7,
+      "foregroundSpawnRate": 0.48,
+      "runs": [
+        {
+          "seed": 1,
+          "alive": 3,
+          "score": 1767,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 2,
+          "alive": 1,
+          "score": 1928,
+          "guardians": 1,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 3,
+          "alive": 4,
+          "score": 1991,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 4,
+          "alive": 4,
+          "score": 1923,
+          "guardians": 0,
+          "lowerLandings": 30,
+          "spawns": 67
+        },
+        {
+          "seed": 5,
+          "alive": 4,
+          "score": 2026,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 6,
+          "alive": 4,
+          "score": 2403,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 7,
+          "alive": 4,
+          "score": 1773,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 8,
+          "alive": 2,
+          "score": 1782,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 9,
+          "alive": 4,
+          "score": 2097,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 10,
+          "alive": 1,
+          "score": 1659,
+          "guardians": 1,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 11,
+          "alive": 5,
+          "score": 1536,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 12,
+          "alive": 1,
+          "score": 1831,
+          "guardians": 1,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 13,
+          "alive": 4,
+          "score": 2317,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 14,
+          "alive": 5,
+          "score": 2052,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 66
+        },
+        {
+          "seed": 15,
+          "alive": 3,
+          "score": 2270,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 16,
+          "alive": 1,
+          "score": 2647,
+          "guardians": 1,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 17,
+          "alive": 4,
+          "score": 1939,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 18,
+          "alive": 5,
+          "score": 1667,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 19,
+          "alive": 4,
+          "score": 2343,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 20,
+          "alive": 5,
+          "score": 1816,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 21,
+          "alive": 2,
+          "score": 1665,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 22,
+          "alive": 1,
+          "score": 1719,
+          "guardians": 1,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 23,
+          "alive": 3,
+          "score": 1563,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 24,
+          "alive": 1,
+          "score": 2002,
+          "guardians": 1,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 25,
+          "alive": 5,
+          "score": 2574,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 26,
+          "alive": 1,
+          "score": 2003,
+          "guardians": 1,
+          "lowerLandings": 31,
+          "spawns": 66
+        },
+        {
+          "seed": 27,
+          "alive": 4,
+          "score": 1324,
+          "guardians": 0,
+          "lowerLandings": 34,
+          "spawns": 67
+        },
+        {
+          "seed": 28,
+          "alive": 5,
+          "score": 1938,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 29,
+          "alive": 4,
+          "score": 2363,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 30,
+          "alive": 5,
+          "score": 1917,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 31,
+          "alive": 4,
+          "score": 1536,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 32,
+          "alive": 3,
+          "score": 1884,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        }
+      ]
+    },
+    {
+      "profile": "regular",
+      "games": 32,
+      "minAlive": 5,
+      "maxAlive": 5,
+      "avgAlive": 5,
+      "guardianGames": 0,
+      "foregroundSpawnRate": 0.481,
+      "runs": [
+        {
+          "seed": 1,
+          "alive": 5,
+          "score": 3427,
+          "guardians": 0,
+          "lowerLandings": 30,
+          "spawns": 67
+        },
+        {
+          "seed": 2,
+          "alive": 5,
+          "score": 3244,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 3,
+          "alive": 5,
+          "score": 3489,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 4,
+          "alive": 5,
+          "score": 2917,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 5,
+          "alive": 5,
+          "score": 2929,
+          "guardians": 0,
+          "lowerLandings": 34,
+          "spawns": 67
+        },
+        {
+          "seed": 6,
+          "alive": 5,
+          "score": 3285,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 7,
+          "alive": 5,
+          "score": 3290,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 8,
+          "alive": 5,
+          "score": 3245,
+          "guardians": 0,
+          "lowerLandings": 30,
+          "spawns": 67
+        },
+        {
+          "seed": 9,
+          "alive": 5,
+          "score": 3590,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 10,
+          "alive": 5,
+          "score": 3399,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 11,
+          "alive": 5,
+          "score": 3129,
+          "guardians": 0,
+          "lowerLandings": 30,
+          "spawns": 65
+        },
+        {
+          "seed": 12,
+          "alive": 5,
+          "score": 3395,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 13,
+          "alive": 5,
+          "score": 3115,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 14,
+          "alive": 5,
+          "score": 3090,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 66
+        },
+        {
+          "seed": 15,
+          "alive": 5,
+          "score": 3257,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 16,
+          "alive": 5,
+          "score": 3207,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 17,
+          "alive": 5,
+          "score": 3105,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 66
+        },
+        {
+          "seed": 18,
+          "alive": 5,
+          "score": 3362,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 19,
+          "alive": 5,
+          "score": 3225,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 20,
+          "alive": 5,
+          "score": 3396,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 66
+        },
+        {
+          "seed": 21,
+          "alive": 5,
+          "score": 3502,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 22,
+          "alive": 5,
+          "score": 3207,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 23,
+          "alive": 5,
+          "score": 3529,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 24,
+          "alive": 5,
+          "score": 3117,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 25,
+          "alive": 5,
+          "score": 3310,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 26,
+          "alive": 5,
+          "score": 3522,
+          "guardians": 0,
+          "lowerLandings": 32,
+          "spawns": 67
+        },
+        {
+          "seed": 27,
+          "alive": 5,
+          "score": 3040,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 28,
+          "alive": 5,
+          "score": 3562,
+          "guardians": 0,
+          "lowerLandings": 30,
+          "spawns": 67
+        },
+        {
+          "seed": 29,
+          "alive": 5,
+          "score": 3212,
+          "guardians": 0,
+          "lowerLandings": 31,
+          "spawns": 67
+        },
+        {
+          "seed": 30,
+          "alive": 5,
+          "score": 3097,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 67
+        },
+        {
+          "seed": 31,
+          "alive": 5,
+          "score": 3500,
+          "guardians": 0,
+          "lowerLandings": 33,
+          "spawns": 66
+        },
+        {
+          "seed": 32,
+          "alive": 5,
+          "score": 3260,
+          "guardians": 0,
+          "lowerLandings": 34,
+          "spawns": 67
+        }
+      ]
+    }
+  ],
+  "retargetCounts": [
+    2,
+    1,
+    1,
+    2
+  ]
+}

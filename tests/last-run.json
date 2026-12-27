@@ -1,0 +1,871 @@
+{
+  "version": "v2.3",
+  "startedAt": "2026-12-27T14:21:45.646Z",
+  "finishedAt": "2026-12-27T14:23:05.944Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "totalChecks": 154,
+  "passed": 154,
+  "failed": 0,
+  "ok": true,
+  "results": [
+    {
+      "viewport": "390x844",
+      "width": 390,
+      "height": 844,
+      "fps": 16,
+      "fatal": null,
+      "checks": [
+        {
+          "name": "页面 HTTP 200 加载",
+          "pass": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "应用就绪：开始界面 + 调试接口 + 主视觉存在",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "开始界面 data-testid=start-screen 可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "主视觉 key-art.png 加载成功（无裂图）",
+          "pass": true,
+          "detail": "{\"complete\":true,\"naturalWidth\":1080,\"naturalHeight\":1920,\"src\":\"http://127.0.0.1:4180/art/key-art.png\",\"rect\":{\"w\":396.20513916015625,\"h\":857.4285888671875},\"artFailedClass\":false}"
+        },
+        {
+          "name": "开始界面文案齐全（标题/副标题/3 条玩法/开始按钮/最高分）",
+          "pass": true,
+          "detail": "{\"title\":\"盖世小鸡\",\"subtitle\":\"珍植保卫战\",\"howto\":[\"按住拖动小鸡自动啄虫\",\"守护珍植少受伤，更盛放\",\"功夫蓄满点「功夫」放旋风\"],\"startLabel\":\"开始守护 60 秒 · 少受伤，养出满园盛放\",\"startSub\":\"60 秒 · 少受伤，养出满园盛放\",\"startFoot\":\"拖动小鸡 · 少伤盛放 · 满槽放旋风\",\"best\":\"0\"}"
+        },
+        {
+          "name": "v2 开始界面文案更新（守护珍植/少受伤，更盛放/养出满园盛放）",
+          "pass": true,
+          "detail": "{\"howto2\":\"守护珍植少受伤，更盛放\",\"startSub\":\"60 秒 · 少受伤，养出满园盛放\",\"startFoot\":\"拖动小鸡 · 少伤盛放 · 满槽放旋风\"}"
+        },
+        {
+          "name": "开始界面无横向/纵向溢出且关键元素在视口内 (390x844)",
+          "pass": true,
+          "detail": "overflowX=0, overflowY=0"
+        },
+        {
+          "name": "音效按钮可切换 aria-pressed 并恢复",
+          "pass": true,
+          "detail": "false -> true -> false"
+        },
+        {
+          "name": "点击 start-button 进入 playing 状态",
+          "pass": true,
+          "detail": "playing"
+        },
+        {
+          "name": "游戏中 HUD 可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "游戏中 HUD 无溢出且元素在视口内 (390x844)",
+          "pass": true,
+          "detail": "overflowX=0, overflowY=0"
+        },
+        {
+          "name": "开局状态正确（时间≈60、分数0、五株植物满血）",
+          "pass": true,
+          "detail": "timeLeft=59.84 score=0 fury=0 plants=100/100/100/100/100"
+        },
+        {
+          "name": "v2 开局植物状态：growth≈0 / stage=0 幼苗 / form=radiant 盛放 / hp=100",
+          "pass": true,
+          "detail": "[{\"growth\":0.0041,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0041,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0041,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0041,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0041,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100}]"
+        },
+        {
+          "name": "v2 开局血条：五株幼苗、4 格仅 1 格亮、data-stage/form/label 与 aria 正确",
+          "pass": true,
+          "detail": "[[\"星辉兰\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"虹彩果\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"月露藤\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"金阳花\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"蜜光桃\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"]]"
+        },
+        {
+          "name": "v2 血条宽度 96px、互不重叠、不被顶栏/功夫按钮遮挡 (390x844)",
+          "pass": true,
+          "detail": "{\"widths\":[96,96,96,96,96],\"overlap\":false,\"furyOverlap\":false,\"minTop\":328.5,\"maxBottom\":508.6875,\"inViewport\":true,\"belowTopbar\":true}"
+        },
+        {
+          "name": "7.0s：仍为幼苗阶段，growth=elapsed/40（约 0.175）",
+          "pass": true,
+          "detail": "{\"elapsed\":7.199,\"plants\":[[0.18,0,\"幼苗\"],[0.18,0,\"幼苗\"],[0.18,0,\"幼苗\"],[0.18,0,\"幼苗\"],[0.18,0,\"幼苗\"]]}"
+        },
+        {
+          "name": "8s：五株标签「抽芽」、2 格亮、data-stage=1、growth=elapsed/40（约 0.20）",
+          "pass": true,
+          "detail": "{\"elapsed\":8.27,\"bars\":[[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"]],\"plants\":[[0.2068,1,\"抽芽\"],[0.2068,1,\"抽芽\"],[0.2068,1,\"抽芽\"],[0.2068,1,\"抽芽\"],[0.2068,1,\"抽芽\"]]}"
+        },
+        {
+          "name": "8s：五株各弹出 1 条阶段轻提示（星辉兰/虹彩果/月露藤 · 抽芽），位于 float-layer",
+          "pass": true,
+          "detail": "[{\"text\":\"星辉兰 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"虹彩果 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"月露藤 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"金阳花 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"蜜光桃 · 抽芽\",\"inToast\":false,\"inFloat\":true}]"
+        },
+        {
+          "name": "8s：阶段轻提示不占用顶部 toast 通道",
+          "pass": true,
+          "detail": "toastText=\"\" shown=false"
+        },
+        {
+          "name": "8s：阶段轻提示约 0.9s 后自动消失",
+          "pass": true,
+          "detail": "duration≈895ms"
+        },
+        {
+          "name": "21.2s：仍为抽芽阶段，growth=elapsed/40（约 0.53）",
+          "pass": true,
+          "detail": "{\"elapsed\":21.383,\"plants\":[[0.5346,1],[0.5346,1],[0.5346,1],[0.5346,1],[0.5346,1]]}"
+        },
+        {
+          "name": "22s：五株标签「含苞」、3 格亮、data-stage=2、growth=elapsed/40（约 0.55）",
+          "pass": true,
+          "detail": "{\"elapsed\":22.23,\"bars\":[[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3]],\"plants\":[[0.5558,2],[0.5558,2],[0.5558,2],[0.5558,2],[0.5558,2]]}"
+        },
+        {
+          "name": "22s：出现 3 条「含苞」轻提示且不占 toast",
+          "pass": true,
+          "detail": "{\"notes\":[\"星辉兰 · 含苞\",\"虹彩果 · 含苞\",\"月露藤 · 含苞\",\"金阳花 · 含苞\",\"蜜光桃 · 含苞\"],\"toastShown\":false,\"toastText\":\"\"}"
+        },
+        {
+          "name": "37.2s：仍为含苞阶段，growth=elapsed/40（约 0.93）",
+          "pass": true,
+          "detail": "{\"elapsed\":37.35,\"plants\":[[0.9337,2],[0.9337,2],[0.9337,2],[0.9337,2],[0.9337,2]]}"
+        },
+        {
+          "name": "38s：满血成熟显示「盛放」、4 格全亮、data-form=radiant、stageName=成熟、growth=elapsed/40（约 0.95）",
+          "pass": true,
+          "detail": "{\"elapsed\":38.314,\"bars\":[[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4]],\"plants\":[[0.9578,3,\"成熟\",\"radiant\"],[0.9578,3,\"成熟\",\"radiant\"],[0.9578,3,\"成熟\",\"radiant\"],[0.9578,3,\"成熟\",\"radiant\"],[0.9578,3,\"成熟\",\"radiant\"]]}"
+        },
+        {
+          "name": "38s：出现 3 条「成熟」轻提示且不占 toast",
+          "pass": true,
+          "detail": "{\"notes\":[\"星辉兰 · 成熟\",\"虹彩果 · 成熟\",\"月露藤 · 成熟\",\"金阳花 · 成熟\",\"蜜光桃 · 成熟\"],\"toastShown\":false,\"toastText\":\"\"}"
+        },
+        {
+          "name": "形态阈值：hp=80.2（>80）→ radiant/盛放（显示血量 81，不提前降级），其余两株保持 radiant/盛放（不串株）",
+          "pass": true,
+          "detail": "{\"p0\":{\"id\":\"orchid\",\"name\":\"星辉兰\",\"hp\":80.2,\"alive\":true,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"radiant\",\"formName\":\"盛放\",\"finalFormName\":\"华彩盛放\",\"guardian\":false},\"labels\":[[\"盛放\",\"81\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4]]}"
+        },
+        {
+          "name": "形态阈值：hp=81 → radiant/盛放",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "形态阈值：hp=80（≤80）→ healthy/茁壮（显示 80）",
+          "pass": true,
+          "detail": "{\"id\":\"orchid\",\"name\":\"星辉兰\",\"hp\":80,\"alive\":true,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=80 → healthy/茁壮（显示 80）",
+          "pass": true,
+          "detail": "{\"id\":\"fruit\",\"name\":\"虹彩果\",\"hp\":80,\"alive\":true,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=50.1 → healthy/茁壮（显示 51，不提前降级）",
+          "pass": true,
+          "detail": "{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":50.1,\"alive\":true,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=50 → stressed/受创（显示 50，4 格保留）",
+          "pass": true,
+          "detail": "{\"p2\":{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":50,\"alive\":true,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"stressed\",\"formName\":\"受创\",\"finalFormName\":\"带伤坚持\",\"guardian\":false},\"bar\":[\"受创\",\"50\",4]}"
+        },
+        {
+          "name": "形态阈值：hp=50 与 hp=0.1 均为 stressed/受创（显示 1）",
+          "pass": true,
+          "detail": "{\"p0\":\"stressed\",\"p1\":\"stressed\",\"hp1\":0.1,\"hpText\":\"1\"}"
+        },
+        {
+          "name": "形态阈值：hp=0 → withered/枯萎（alive=false、血条显示「枯萎」、aria 已枯萎、4 格保留但置灰）",
+          "pass": true,
+          "detail": "{\"state\":{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":0,\"alive\":false,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"withered\",\"formName\":\"枯萎\",\"finalFormName\":\"枯萎了\",\"guardian\":false},\"bar\":{\"label\":\"枯萎\",\"hpText\":\"0\",\"dead\":true,\"pips\":4,\"growthDead\":true,\"aria\":\"月露藤，已枯萎，形态：枯萎\"}}"
+        },
+        {
+          "name": "形态组合：hp 90/60/0 → 标签 盛放/茁壮/枯萎、data-form radiant/healthy/withered",
+          "pass": true,
+          "detail": "[[\"盛放\",\"radiant\",4],[\"茁壮\",\"healthy\",4],[\"枯萎\",\"withered\",4],[\"盛放\",\"radiant\",4],[\"盛放\",\"radiant\",4]]"
+        },
+        {
+          "name": "重开后植物生长/形态/血条全部重置（幼苗/1 格/radiant/100 血，result 隐藏）",
+          "pass": true,
+          "detail": "{\"plants\":[[0.0041,0,\"radiant\"],[0.0041,0,\"radiant\"],[0.0041,0,\"radiant\"],[0.0041,0,\"radiant\"],[0.0041,0,\"radiant\"]],\"bars\":[[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1]]}"
+        },
+        {
+          "name": "真实鼠标拖动使小鸡位置改变",
+          "pass": true,
+          "detail": "(0.00,6.00) -> (1.68,3.90) dist=2.69 targetHit={\"tag\":\"CANVAS\",\"id\":\"scene\",\"testid\":\"canvas\"}"
+        },
+        {
+          "name": "键盘方向键使小鸡位置改变",
+          "pass": true,
+          "detail": "x 1.68 -> 2.40 (dx=0.72)"
+        },
+        {
+          "name": "spawnBug(\"aphid\") 生成于开放空地并带 v2 字段（landX/landZ/start/attack/maxHp/facing）",
+          "pass": true,
+          "detail": "{\"id\":1,\"state\":\"fall\",\"land\":[-2.3122225800171226,-1.372583440098824],\"start\":[-2.13158013989871,-1.3657079284525468],\"attack\":[-1.5685930947871594,3.7353872589574824],\"maxHp\":1}"
+        },
+        {
+          "name": "debug.project(bug.x, bug.z) 返回有效屏幕坐标且在画布内",
+          "pass": true,
+          "detail": "{\"id\":1,\"type\":\"aphid\",\"state\":\"bite\",\"x\":117.533226866811,\"y\":515.5881615165111,\"visible\":true,\"hit\":{\"tag\":\"CANVAS\",\"id\":\"scene\",\"testid\":\"canvas\"}}"
+        },
+        {
+          "name": "拖到虫子上后自动啄食产生击杀/分数",
+          "pass": true,
+          "detail": "kills 0 -> 1, score 0 -> 10, combo=1, fury=10"
+        },
+        {
+          "name": "forceFury 后功夫按钮进入 ready 状态（满 100）",
+          "pass": true,
+          "detail": "{\"ready\":true,\"ariaDisabled\":\"false\",\"ariaLabel\":\"功夫已蓄满，点击释放金翅旋风\",\"meterNow\":\"100\",\"countText\":\"100/100\"}"
+        },
+        {
+          "name": "点击功夫按钮释放旋风：场上虫子清空且分数增加、功夫值清零",
+          "pass": true,
+          "detail": "bugs 3 -> 0, score 10 -> 55, fury=0, furyActive=0.70"
+        },
+        {
+          "name": "暂停后进入 paused 且暂停层可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "暂停层按钮定位唯一（restart-button/home-button 仅暂停层可见）",
+          "pass": true,
+          "detail": "{\"restartVisible\":1,\"homeVisible\":1,\"resumeVisible\":true,\"overlayInPause\":true}"
+        },
+        {
+          "name": "暂停层无溢出且按钮在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "暂停时计时与植物生长冻结（1.2s 内 timeLeft/growth/stage 不变）",
+          "pass": true,
+          "detail": "timeLeft 49.462 -> 49.462, growth 0.2635 -> 0.2635"
+        },
+        {
+          "name": "点击继续后恢复 playing 且计时继续减少",
+          "pass": true,
+          "detail": "timeLeft 49.46 -> 49.38"
+        },
+        {
+          "name": "倒计时归零后进入结算并显示分数/评级/再守一局按钮",
+          "pass": true,
+          "detail": "{\"score\":\"55\",\"rank\":\"A\",\"title\":\"守护达人！\",\"restartText\":\"再守一局\",\"homeText\":\"返回首页\"}"
+        },
+        {
+          "name": "结算时 restart-button/home-button 仅结算层可见",
+          "pass": true,
+          "detail": "visibleRestart=1, visibleHome=1"
+        },
+        {
+          "name": "结算层无溢出且关键元素在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "结算分数与局内分数一致",
+          "pass": true,
+          "detail": "result-score=55, state.score=55, timeLeft=0"
+        },
+        {
+          "name": "v2 结算数据：lastResult.plants 形态/growth=1/stage=3 与 growthSummary {3,1,1,0,perfect:false}",
+          "pass": true,
+          "detail": "{\"summary\":{\"radiant\":3,\"healthy\":1,\"stressed\":1,\"withered\":0,\"perfect\":false},\"plants\":[[\"radiant\",\"盛放\",\"华彩盛放\",1,3],[\"healthy\",\"茁壮\",\"茁壮成长\",1,3],[\"stressed\",\"受创\",\"带伤坚持\",1,3],[\"radiant\",\"盛放\",\"华彩盛放\",1,3],[\"radiant\",\"盛放\",\"华彩盛放\",1,3]]}"
+        },
+        {
+          "name": "v2 混合形态结算：每株最终形态名 华彩盛放/茁壮成长/带伤坚持",
+          "pass": true,
+          "detail": "[\"华彩盛放\",\"茁壮成长\",\"带伤坚持\"]"
+        },
+        {
+          "name": "v2 成长成果：标题/四项计数 3,1,1,0 之和=5，与 lastResult 一致",
+          "pass": true,
+          "detail": "{\"text\":\"成长成果\\n              完美守护\\n            \\n            \\n              盛放 ×3\\n              茁壮 ×1\\n              受创 ×1\\n              枯萎 ×0\",\"counts\":[\"3\",\"1\",\"1\",\"0\"]}"
+        },
+        {
+          "name": "v2 非完美：完美守护隐藏，成长提示引导五株都盛放，冲 S 提示正常",
+          "pass": true,
+          "detail": "{\"perfectHidden\":true,\"perfectVisible\":false,\"growthHint\":\"再少受点伤，让五株都盛放，就能解锁「完美守护」！\",\"rankHint\":\"还差 1345 分就能冲上 S！\",\"rank\":\"A\"}"
+        },
+        {
+          "name": "重开后状态重置（时间/分数/连击/击杀/功夫/植物生长与形态）",
+          "pass": true,
+          "detail": "{\"timeLeft\":59.87,\"score\":0,\"kills\":0,\"fury\":0,\"plants\":[[100,0.0033,0,\"radiant\"],[100,0.0033,0,\"radiant\"],[100,0.0033,0,\"radiant\"],[100,0.0033,0,\"radiant\"],[100,0.0033,0,\"radiant\"]],\"timerDom\":\"60\",\"scoreDom\":\"0\",\"bars\":[[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1]]}"
+        },
+        {
+          "name": "v2 空地落点（100 次采样）：全部在 x[-2.8,2.8] z[-1.75,5.9] 内且带完整字段",
+          "pass": true,
+          "detail": "count=100, inBounds=true, fieldsOk=true"
+        },
+        {
+          "name": "v2 空地落点：下落水平漂移 ≤0.4（start→land）",
+          "pass": true,
+          "detail": "maxDrift=0.283"
+        },
+        {
+          "name": "v2 空地落点：避开植物排除区（目标株 ≥ landingMin，其余株 ≥1.0）",
+          "pass": true,
+          "detail": "100/100 合规"
+        },
+        {
+          "name": "v2 空地落点：避开小鸡排除区（普通 ≥1.15，虫王 ≥1.5）",
+          "pass": true,
+          "detail": "100/100 合规（小鸡 -2.50,3.41）"
+        },
+        {
+          "name": "v2 空地落点：四象限覆盖均衡（每象限 ≥6）且五株目标均被锁定",
+          "pass": true,
+          "detail": "{\"quad\":{\"lb\":17,\"rb\":16,\"lf\":30,\"rf\":37},\"targetCounts\":[20,20,20,20,20]}"
+        },
+        {
+          "name": "v2 空地落点投影：全部在屏幕内、不被顶栏/功夫按钮遮挡",
+          "pass": true,
+          "detail": "100/100 投影合规"
+        },
+        {
+          "name": "v2 下落阶段（state=fall）不可被啄：小鸡赶到落点下方仍不掉血，落地后（seek/bite）可被啄杀",
+          "pass": true,
+          "detail": "{\"fallHpOk\":true,\"sawCloseDuringFall\":true,\"observedLandingState\":\"seek\",\"fallKilled\":true}"
+        },
+        {
+          "name": "v2 落地后沿直线爬向目标植物攻击位（fall→seek→bite），到达后啃咬对应植物掉血",
+          "pass": true,
+          "detail": "{\"landToAttack\":0.88,\"seekSnap\":{\"x\":-0.03855984997128793,\"z\":3.7542916520230967,\"d\":0.7862824050619095,\"state\":\"seek\"},\"biteSnap\":{\"x\":-0.7234963476450463,\"z\":4.140428952298978,\"state\":\"bite\",\"dAttack\":0,\"dPlant\":0.8339999999999999,\"targetPlant\":3},\"before\":[100,100,100,100,100],\"after\":[100,100,100,99.3,100]}"
+        },
+        {
+          "name": "v2 直接跳到 38s：只触发 3 条「成熟」轻提示，不重复补发抽芽/含苞（不刷屏）",
+          "pass": true,
+          "detail": "[\"星辉兰 · 成熟\",\"虹彩果 · 成熟\",\"月露藤 · 成熟\",\"金阳花 · 成熟\",\"蜜光桃 · 成熟\"]"
+        },
+        {
+          "name": "v2 完美守护结算：五株全 radiant → growthSummary.perfect=true、显示「完美守护」、计数 5/0/0/0",
+          "pass": true,
+          "detail": "{\"summary\":{\"radiant\":5,\"healthy\":0,\"stressed\":0,\"withered\":0,\"perfect\":true},\"forms\":[\"华彩盛放\",\"华彩盛放\",\"华彩盛放\"],\"counts\":[\"5\",\"0\",\"0\",\"0\"],\"perfectHidden\":false,\"perfectVisible\":true,\"perfectText\":\"完美守护\"}"
+        },
+        {
+          "name": "v2 完美 + 非 S：评级仍为 A（不受成长影响），双提示文案正确",
+          "pass": true,
+          "detail": "{\"rank\":\"A\",\"rankHint\":\"还差 1400 分就能冲上 S！\",\"growthHint\":\"五株已全部盛放，再拿 1400 分就是双喜临门！\"}"
+        },
+        {
+          "name": "v2 完美守护结算层无溢出、按钮在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "v2 完美局重开后：结算层隐藏、完美徽标不再可见、血条回到幼苗/1 格",
+          "pass": true,
+          "detail": "{\"resultHidden\":true,\"perfectVisible\":false,\"bars\":[{\"label\":\"幼苗\",\"pips\":1},{\"label\":\"幼苗\",\"pips\":1},{\"label\":\"幼苗\",\"pips\":1},{\"label\":\"幼苗\",\"pips\":1},{\"label\":\"幼苗\",\"pips\":1}]}"
+        },
+        {
+          "name": "v2 枯萎结算：形态名 华彩盛放/带伤坚持/枯萎了，计数 3/0/1/1 之和=5，完美隐藏",
+          "pass": true,
+          "detail": "{\"forms\":[\"华彩盛放\",\"带伤坚持\",\"枯萎了\"],\"counts\":[\"3\",\"0\",\"1\",\"1\"],\"summary\":{\"radiant\":3,\"healthy\":0,\"stressed\":1,\"withered\":1,\"perfect\":false},\"deadCards\":[false,false,true]}"
+        },
+        {
+          "name": "v2 枯萎结算（4 株存活、0 分）评级为 B，成长提示与冲 S 提示正确、无 NaN/undefined",
+          "pass": true,
+          "detail": "{\"rank\":\"B\",\"rankHint\":\"五株全活 + 1400 分即可获得 S，下次一株都别丢！\",\"growthHint\":\"少受伤才能长得盛放，下局把五株都养到最好看！\"}"
+        },
+        {
+          "name": "v2 枯萎结算层无溢出、按钮在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "v2 结算「返回首页」回到菜单并保留最高分",
+          "pass": true,
+          "detail": "{\"startVisible\":true,\"resultHidden\":true,\"menuBest\":\"55\",\"bestStored\":\"55\"}"
+        },
+        {
+          "name": "v2 真实触摸（CDP touchStart/Move/End + z-0.46 补偿）拖到落地虫位置：目标坐标命中、小鸡追上并啄杀",
+          "pass": true,
+          "detail": "{\"bug\":{\"id\":1,\"x\":-0.14087533106035405,\"z\":0.7492348359271613,\"state\":\"bite\"},\"target\":{\"x\":188.82037537159454,\"y\":442.83285095595824},\"compErr\":0,\"touchKilled\":true,\"kills\":\"0->3\",\"score\":\"0->40\",\"chickenToBug\":0}"
+        },
+        {
+          "name": "无 pageerror",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无 console error",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无 4xx/5xx 响应",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无失败网络请求",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "issues": [],
+      "screenshots": [
+        "tests/screenshots/menu-390x844.png",
+        "tests/screenshots/stage1-note-390x844.png",
+        "tests/screenshots/radiant-390x844.png",
+        "tests/screenshots/forms-390x844.png",
+        "tests/screenshots/gameplay-390x844.png",
+        "tests/screenshots/fury-390x844.png",
+        "tests/screenshots/fury-active-390x844.png",
+        "tests/screenshots/result-390x844.png",
+        "tests/screenshots/landing-390x844.png",
+        "tests/screenshots/crawling-390x844.png",
+        "tests/screenshots/result-perfect-390x844.png",
+        "tests/screenshots/result-withered-390x844.png",
+        "tests/screenshots/touch-kill-390x844.png"
+      ],
+      "console": {
+        "errors": [],
+        "warnings": [
+          "[.WebGL-0x552400609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x552400609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x552400609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x552400609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+        ],
+        "pageErrors": [],
+        "badResponses": [],
+        "requestFailures": [],
+        "logCount": 0
+      }
+    },
+    {
+      "viewport": "360x800",
+      "width": 360,
+      "height": 800,
+      "fps": 24,
+      "fatal": null,
+      "checks": [
+        {
+          "name": "页面 HTTP 200 加载",
+          "pass": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "应用就绪：开始界面 + 调试接口 + 主视觉存在",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "开始界面 data-testid=start-screen 可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "主视觉 key-art.png 加载成功（无裂图）",
+          "pass": true,
+          "detail": "{\"complete\":true,\"naturalWidth\":1080,\"naturalHeight\":1920,\"src\":\"http://127.0.0.1:4180/art/key-art.png\",\"rect\":{\"w\":366.03057861328125,\"h\":813.4013671875},\"artFailedClass\":false}"
+        },
+        {
+          "name": "开始界面文案齐全（标题/副标题/3 条玩法/开始按钮/最高分）",
+          "pass": true,
+          "detail": "{\"title\":\"盖世小鸡\",\"subtitle\":\"珍植保卫战\",\"howto\":[\"按住拖动小鸡自动啄虫\",\"守护珍植少受伤，更盛放\",\"功夫蓄满点「功夫」放旋风\"],\"startLabel\":\"开始守护 60 秒 · 少受伤，养出满园盛放\",\"startSub\":\"60 秒 · 少受伤，养出满园盛放\",\"startFoot\":\"拖动小鸡 · 少伤盛放 · 满槽放旋风\",\"best\":\"0\"}"
+        },
+        {
+          "name": "v2 开始界面文案更新（守护珍植/少受伤，更盛放/养出满园盛放）",
+          "pass": true,
+          "detail": "{\"howto2\":\"守护珍植少受伤，更盛放\",\"startSub\":\"60 秒 · 少受伤，养出满园盛放\",\"startFoot\":\"拖动小鸡 · 少伤盛放 · 满槽放旋风\"}"
+        },
+        {
+          "name": "开始界面无横向/纵向溢出且关键元素在视口内 (360x800)",
+          "pass": true,
+          "detail": "overflowX=0, overflowY=0"
+        },
+        {
+          "name": "音效按钮可切换 aria-pressed 并恢复",
+          "pass": true,
+          "detail": "false -> true -> false"
+        },
+        {
+          "name": "点击 start-button 进入 playing 状态",
+          "pass": true,
+          "detail": "playing"
+        },
+        {
+          "name": "游戏中 HUD 可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "游戏中 HUD 无溢出且元素在视口内 (360x800)",
+          "pass": true,
+          "detail": "overflowX=0, overflowY=0"
+        },
+        {
+          "name": "开局状态正确（时间≈60、分数0、五株植物满血）",
+          "pass": true,
+          "detail": "timeLeft=59.78 score=0 fury=0 plants=100/100/100/100/100"
+        },
+        {
+          "name": "v2 开局植物状态：growth≈0 / stage=0 幼苗 / form=radiant 盛放 / hp=100",
+          "pass": true,
+          "detail": "[{\"growth\":0.0054,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0054,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0054,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0054,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100},{\"growth\":0.0054,\"stage\":0,\"stageName\":\"幼苗\",\"form\":\"radiant\",\"formName\":\"盛放\",\"hp\":100}]"
+        },
+        {
+          "name": "v2 开局血条：五株幼苗、4 格仅 1 格亮、data-stage/form/label 与 aria 正确",
+          "pass": true,
+          "detail": "[[\"星辉兰\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"虹彩果\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"月露藤\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"金阳花\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"],[\"蜜光桃\",\"幼苗\",\"0\",\"radiant\",1,\"1\",\"生长阶段 1/4：幼苗\"]]"
+        },
+        {
+          "name": "v2 血条宽度 96px、互不重叠、不被顶栏/功夫按钮遮挡 (360x800)",
+          "pass": true,
+          "detail": "{\"widths\":[96,96,96,96,96],\"overlap\":false,\"furyOverlap\":false,\"minTop\":309.703125,\"maxBottom\":479.5,\"inViewport\":true,\"belowTopbar\":true}"
+        },
+        {
+          "name": "7.0s：仍为幼苗阶段，growth=elapsed/40（约 0.175）",
+          "pass": true,
+          "detail": "{\"elapsed\":7.1,\"plants\":[[0.1775,0,\"幼苗\"],[0.1775,0,\"幼苗\"],[0.1775,0,\"幼苗\"],[0.1775,0,\"幼苗\"],[0.1775,0,\"幼苗\"]]}"
+        },
+        {
+          "name": "8s：五株标签「抽芽」、2 格亮、data-stage=1、growth=elapsed/40（约 0.20）",
+          "pass": true,
+          "detail": "{\"elapsed\":8.237,\"bars\":[[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"],[\"抽芽\",\"1\",2,\"2\",\"生长阶段 2/4：抽芽\"]],\"plants\":[[0.2059,1,\"抽芽\"],[0.2059,1,\"抽芽\"],[0.2059,1,\"抽芽\"],[0.2059,1,\"抽芽\"],[0.2059,1,\"抽芽\"]]}"
+        },
+        {
+          "name": "8s：五株各弹出 1 条阶段轻提示（星辉兰/虹彩果/月露藤 · 抽芽），位于 float-layer",
+          "pass": true,
+          "detail": "[{\"text\":\"星辉兰 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"虹彩果 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"月露藤 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"金阳花 · 抽芽\",\"inToast\":false,\"inFloat\":true},{\"text\":\"蜜光桃 · 抽芽\",\"inToast\":false,\"inFloat\":true}]"
+        },
+        {
+          "name": "8s：阶段轻提示不占用顶部 toast 通道",
+          "pass": true,
+          "detail": "toastText=\"\" shown=false"
+        },
+        {
+          "name": "8s：阶段轻提示约 0.9s 后自动消失",
+          "pass": true,
+          "detail": "duration≈998ms"
+        },
+        {
+          "name": "21.2s：仍为抽芽阶段，growth=elapsed/40（约 0.53）",
+          "pass": true,
+          "detail": "{\"elapsed\":21.313,\"plants\":[[0.5328,1],[0.5328,1],[0.5328,1],[0.5328,1],[0.5328,1]]}"
+        },
+        {
+          "name": "22s：五株标签「含苞」、3 格亮、data-stage=2、growth=elapsed/40（约 0.55）",
+          "pass": true,
+          "detail": "{\"elapsed\":22.167,\"bars\":[[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3],[\"含苞\",\"2\",3]],\"plants\":[[0.5542,2],[0.5542,2],[0.5542,2],[0.5542,2],[0.5542,2]]}"
+        },
+        {
+          "name": "22s：出现 3 条「含苞」轻提示且不占 toast",
+          "pass": true,
+          "detail": "{\"notes\":[\"星辉兰 · 含苞\",\"虹彩果 · 含苞\",\"月露藤 · 含苞\",\"金阳花 · 含苞\",\"蜜光桃 · 含苞\"],\"toastShown\":false,\"toastText\":\"\"}"
+        },
+        {
+          "name": "37.2s：仍为含苞阶段，growth=elapsed/40（约 0.93）",
+          "pass": true,
+          "detail": "{\"elapsed\":37.326,\"plants\":[[0.9332,2],[0.9332,2],[0.9332,2],[0.9332,2],[0.9332,2]]}"
+        },
+        {
+          "name": "38s：满血成熟显示「盛放」、4 格全亮、data-form=radiant、stageName=成熟、growth=elapsed/40（约 0.95）",
+          "pass": true,
+          "detail": "{\"elapsed\":38.183,\"bars\":[[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4],[\"盛放\",\"radiant\",\"3\",4]],\"plants\":[[0.9546,3,\"成熟\",\"radiant\"],[0.9546,3,\"成熟\",\"radiant\"],[0.9546,3,\"成熟\",\"radiant\"],[0.9546,3,\"成熟\",\"radiant\"],[0.9546,3,\"成熟\",\"radiant\"]]}"
+        },
+        {
+          "name": "38s：出现 3 条「成熟」轻提示且不占 toast",
+          "pass": true,
+          "detail": "{\"notes\":[\"星辉兰 · 成熟\",\"虹彩果 · 成熟\",\"月露藤 · 成熟\",\"金阳花 · 成熟\",\"蜜光桃 · 成熟\"],\"toastShown\":false,\"toastText\":\"\"}"
+        },
+        {
+          "name": "形态阈值：hp=80.2（>80）→ radiant/盛放（显示血量 81，不提前降级），其余两株保持 radiant/盛放（不串株）",
+          "pass": true,
+          "detail": "{\"p0\":{\"id\":\"orchid\",\"name\":\"星辉兰\",\"hp\":80.2,\"alive\":true,\"growth\":0.9899,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"radiant\",\"formName\":\"盛放\",\"finalFormName\":\"华彩盛放\",\"guardian\":false},\"labels\":[[\"盛放\",\"81\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4],[\"盛放\",\"100\",4]]}"
+        },
+        {
+          "name": "形态阈值：hp=81 → radiant/盛放",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "形态阈值：hp=80（≤80）→ healthy/茁壮（显示 80）",
+          "pass": true,
+          "detail": "{\"id\":\"orchid\",\"name\":\"星辉兰\",\"hp\":80,\"alive\":true,\"growth\":0.9914,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=80 → healthy/茁壮（显示 80）",
+          "pass": true,
+          "detail": "{\"id\":\"fruit\",\"name\":\"虹彩果\",\"hp\":80,\"alive\":true,\"growth\":0.9956,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=50.1 → healthy/茁壮（显示 51，不提前降级）",
+          "pass": true,
+          "detail": "{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":50.1,\"alive\":true,\"growth\":0.9972,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"healthy\",\"formName\":\"茁壮\",\"finalFormName\":\"茁壮成长\",\"guardian\":false}"
+        },
+        {
+          "name": "形态阈值：hp=50 → stressed/受创（显示 50，4 格保留）",
+          "pass": true,
+          "detail": "{\"p2\":{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":50,\"alive\":true,\"growth\":0.9988,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"stressed\",\"formName\":\"受创\",\"finalFormName\":\"带伤坚持\",\"guardian\":false},\"bar\":[\"受创\",\"50\",4]}"
+        },
+        {
+          "name": "形态阈值：hp=50 与 hp=0.1 均为 stressed/受创（显示 1）",
+          "pass": true,
+          "detail": "{\"p0\":\"stressed\",\"p1\":\"stressed\",\"hp1\":0.1,\"hpText\":\"1\"}"
+        },
+        {
+          "name": "形态阈值：hp=0 → withered/枯萎（alive=false、血条显示「枯萎」、aria 已枯萎、4 格保留但置灰）",
+          "pass": true,
+          "detail": "{\"state\":{\"id\":\"vine\",\"name\":\"月露藤\",\"hp\":0,\"alive\":false,\"growth\":1,\"stage\":3,\"stageName\":\"成熟\",\"form\":\"withered\",\"formName\":\"枯萎\",\"finalFormName\":\"枯萎了\",\"guardian\":false},\"bar\":{\"label\":\"枯萎\",\"hpText\":\"0\",\"dead\":true,\"pips\":4,\"growthDead\":true,\"aria\":\"月露藤，已枯萎，形态：枯萎\"}}"
+        },
+        {
+          "name": "形态组合：hp 90/60/0 → 标签 盛放/茁壮/枯萎、data-form radiant/healthy/withered",
+          "pass": true,
+          "detail": "[[\"盛放\",\"radiant\",4],[\"茁壮\",\"healthy\",4],[\"枯萎\",\"withered\",4],[\"盛放\",\"radiant\",4],[\"盛放\",\"radiant\",4]]"
+        },
+        {
+          "name": "重开后植物生长/形态/血条全部重置（幼苗/1 格/radiant/100 血，result 隐藏）",
+          "pass": true,
+          "detail": "{\"plants\":[[0.0017,0,\"radiant\"],[0.0017,0,\"radiant\"],[0.0017,0,\"radiant\"],[0.0017,0,\"radiant\"],[0.0017,0,\"radiant\"]],\"bars\":[[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1]]}"
+        },
+        {
+          "name": "真实鼠标拖动使小鸡位置改变",
+          "pass": true,
+          "detail": "(0.00,6.00) -> (1.63,3.92) dist=2.64 targetHit={\"tag\":\"CANVAS\",\"id\":\"scene\",\"testid\":\"canvas\"}"
+        },
+        {
+          "name": "键盘方向键使小鸡位置改变",
+          "pass": true,
+          "detail": "x 1.63 -> 2.17 (dx=0.54)"
+        },
+        {
+          "name": "spawnBug(\"aphid\") 生成于开放空地并带 v2 字段（landX/landZ/start/attack/maxHp/facing）",
+          "pass": true,
+          "detail": "{\"id\":1,\"state\":\"fall\",\"land\":[-2.786793508864202,-1.3747696433854435],\"start\":[-2.5745930410591864,-1.4012664496553089],\"attack\":[0.9711644360403805,3.8803920978009048],\"maxHp\":1}"
+        },
+        {
+          "name": "debug.project(bug.x, bug.z) 返回有效屏幕坐标且在画布内",
+          "pass": true,
+          "detail": "{\"id\":1,\"type\":\"aphid\",\"state\":\"bite\",\"x\":224.5948170286886,\"y\":490.7607898978925,\"visible\":true,\"hit\":{\"tag\":\"CANVAS\",\"id\":\"scene\",\"testid\":\"canvas\"}}"
+        },
+        {
+          "name": "拖到虫子上后自动啄食产生击杀/分数",
+          "pass": true,
+          "detail": "kills 0 -> 1, score 0 -> 10, combo=1, fury=10"
+        },
+        {
+          "name": "forceFury 后功夫按钮进入 ready 状态（满 100）",
+          "pass": true,
+          "detail": "{\"ready\":true,\"ariaDisabled\":\"false\",\"ariaLabel\":\"功夫已蓄满，点击释放金翅旋风\",\"meterNow\":\"100\",\"countText\":\"100/100\"}"
+        },
+        {
+          "name": "点击功夫按钮释放旋风：场上虫子清空且分数增加、功夫值清零",
+          "pass": true,
+          "detail": "bugs 3 -> 0, score 10 -> 55, fury=0, furyActive=0.70"
+        },
+        {
+          "name": "暂停后进入 paused 且暂停层可见",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "暂停层按钮定位唯一（restart-button/home-button 仅暂停层可见）",
+          "pass": true,
+          "detail": "{\"restartVisible\":1,\"homeVisible\":1,\"resumeVisible\":true,\"overlayInPause\":true}"
+        },
+        {
+          "name": "暂停层无溢出且按钮在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "暂停时计时与植物生长冻结（1.2s 内 timeLeft/growth/stage 不变）",
+          "pass": true,
+          "detail": "timeLeft 51.089 -> 51.089, growth 0.2228 -> 0.2228"
+        },
+        {
+          "name": "点击继续后恢复 playing 且计时继续减少",
+          "pass": true,
+          "detail": "timeLeft 51.09 -> 51.02"
+        },
+        {
+          "name": "倒计时归零后进入结算并显示分数/评级/再守一局按钮",
+          "pass": true,
+          "detail": "{\"score\":\"55\",\"rank\":\"A\",\"title\":\"守护达人！\",\"restartText\":\"再守一局\",\"homeText\":\"返回首页\"}"
+        },
+        {
+          "name": "结算时 restart-button/home-button 仅结算层可见",
+          "pass": true,
+          "detail": "visibleRestart=1, visibleHome=1"
+        },
+        {
+          "name": "结算层无溢出且关键元素在视口内",
+          "pass": true,
+          "detail": "ok"
+        },
+        {
+          "name": "结算分数与局内分数一致",
+          "pass": true,
+          "detail": "result-score=55, state.score=55, timeLeft=0"
+        },
+        {
+          "name": "v2 结算数据：lastResult.plants 形态/growth=1/stage=3 与 growthSummary {3,1,1,0,perfect:false}",
+          "pass": true,
+          "detail": "{\"summary\":{\"radiant\":3,\"healthy\":1,\"stressed\":1,\"withered\":0,\"perfect\":false},\"plants\":[[\"radiant\",\"盛放\",\"华彩盛放\",1,3],[\"healthy\",\"茁壮\",\"茁壮成长\",1,3],[\"stressed\",\"受创\",\"带伤坚持\",1,3],[\"radiant\",\"盛放\",\"华彩盛放\",1,3],[\"radiant\",\"盛放\",\"华彩盛放\",1,3]]}"
+        },
+        {
+          "name": "v2 混合形态结算：每株最终形态名 华彩盛放/茁壮成长/带伤坚持",
+          "pass": true,
+          "detail": "[\"华彩盛放\",\"茁壮成长\",\"带伤坚持\"]"
+        },
+        {
+          "name": "v2 成长成果：标题/四项计数 3,1,1,0 之和=5，与 lastResult 一致",
+          "pass": true,
+          "detail": "{\"text\":\"成长成果\\n              完美守护\\n            \\n            \\n              盛放 ×3\\n              茁壮 ×1\\n              受创 ×1\\n              枯萎 ×0\",\"counts\":[\"3\",\"1\",\"1\",\"0\"]}"
+        },
+        {
+          "name": "v2 非完美：完美守护隐藏，成长提示引导五株都盛放，冲 S 提示正常",
+          "pass": true,
+          "detail": "{\"perfectHidden\":true,\"perfectVisible\":false,\"growthHint\":\"再少受点伤，让五株都盛放，就能解锁「完美守护」！\",\"rankHint\":\"还差 1345 分就能冲上 S！\",\"rank\":\"A\"}"
+        },
+        {
+          "name": "重开后状态重置（时间/分数/连击/击杀/功夫/植物生长与形态）",
+          "pass": true,
+          "detail": "{\"timeLeft\":59.93,\"score\":0,\"kills\":0,\"fury\":0,\"plants\":[[100,0.0017,0,\"radiant\"],[100,0.0017,0,\"radiant\"],[100,0.0017,0,\"radiant\"],[100,0.0017,0,\"radiant\"],[100,0.0017,0,\"radiant\"]],\"timerDom\":\"60\",\"scoreDom\":\"0\",\"bars\":[[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1]]}"
+        },
+        {
+          "name": "无 pageerror",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无 console error",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无 4xx/5xx 响应",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "无失败网络请求",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "issues": [],
+      "screenshots": [
+        "tests/screenshots/menu-360x800.png",
+        "tests/screenshots/stage1-note-360x800.png",
+        "tests/screenshots/radiant-360x800.png",
+        "tests/screenshots/forms-360x800.png",
+        "tests/screenshots/gameplay-360x800.png",
+        "tests/screenshots/fury-360x800.png",
+        "tests/screenshots/fury-active-360x800.png",
+        "tests/screenshots/result-360x800.png"
+      ],
+      "console": {
+        "errors": [],
+        "warnings": [],
+        "pageErrors": [],
+        "badResponses": [],
+        "requestFailures": [],
+        "logCount": 0
+      }
+    },
+    {
+      "viewport": "360x640",
+      "width": 360,
+      "height": 640,
+      "fps": null,
+      "fatal": null,
+      "checks": [
+        {
+          "name": "360×640 页面 HTTP 200 加载",
+          "pass": true,
+          "detail": "status=200"
+        },
+        {
+          "name": "360×640 应用就绪（开始界面 + 调试接口 + 主视觉）",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "360×640 开始界面 v2 文案完整",
+          "pass": true,
+          "detail": "{\"howto\":[\"按住拖动小鸡自动啄虫\",\"守护珍植少受伤，更盛放\",\"功夫蓄满点「功夫」放旋风\"],\"startSub\":\"60 秒 · 少受伤，养出满园盛放\",\"howtoDisplay\":\"flex\"}"
+        },
+        {
+          "name": "360×640 开始界面无溢出、开始按钮完整在视口内",
+          "pass": true,
+          "detail": "overflowX=0, overflowY=0"
+        },
+        {
+          "name": "360×640 血条：五株 96px、互不重叠、不被顶栏/功夫按钮遮挡、无溢出",
+          "pass": true,
+          "detail": "{\"widths\":[96,96,96,96,96],\"overlap\":false,\"furyOverlap\":false,\"minTop\":189,\"maxBottom\":355,\"inViewport\":true,\"belowTopbar\":true}"
+        },
+        {
+          "name": "360×640 血条标签与 4 格：盛放/茁壮/枯萎、各 4 格亮",
+          "pass": true,
+          "detail": "[[\"盛放\",\"radiant\",4,\"90\"],[\"茁壮\",\"healthy\",4,\"60\"],[\"枯萎\",\"withered\",4,\"0\"],[\"盛放\",\"radiant\",4,\"100\"],[\"盛放\",\"radiant\",4,\"100\"]]"
+        },
+        {
+          "name": "360×640 四角最远落点（x=±2.6、z=5.9/-1.75 + 0.46 补偿）触摸均可精确到达（屏幕内且命中画布）",
+          "pass": true,
+          "detail": "[{\"corner\":[2.6,5.9],\"screen\":[316,497],\"visible\":true,\"hit\":\"scene\",\"reached\":true,\"tx\":2.6,\"tz\":5.9},{\"corner\":[-2.6,5.9],\"screen\":[44,497],\"visible\":true,\"hit\":\"scene\",\"reached\":true,\"tx\":-2.6,\"tz\":5.9},{\"corner\":[2.6,-1.75],\"screen\":[275,286],\"visible\":true,\"hit\":\"scene\",\"reached\":true,\"tx\":2.6,\"tz\":-1.75},{\"corner\":[-2.6,-1.75],\"screen\":[85,286],\"visible\":true,\"hit\":\"scene\",\"reached\":true,\"tx\":-2.6,\"tz\":-1.75}]"
+        },
+        {
+          "name": "360×640 结算：成长成果/形态名/计数正确（华彩盛放/茁壮成长/枯萎了，3/1/0/1）",
+          "pass": true,
+          "detail": "{\"forms\":[\"华彩盛放\",\"茁壮成长\",\"枯萎了\"],\"counts\":[\"3\",\"1\",\"0\",\"1\"],\"perfectVisible\":false}"
+        },
+        {
+          "name": "360×640 结算：按钮完整可见可点（再守一局/返回首页在视口内），无横向/纵向溢出、无需滚动",
+          "pass": true,
+          "detail": "{\"restart\":{\"left\":29.375856399536133,\"right\":192.0792407989502,\"top\":509.151123046875,\"bottom\":553.0416259765625},\"home\":{\"left\":200.059326171875,\"right\":330.6241455078125,\"top\":509.151123046875,\"bottom\":553.0416259765625},\"card\":{\"left\":14.413192749023438,\"right\":345.58677673339844,\"top\":74.96890258789062,\"bottom\":567.0067138671875},\"overlayScrollable\":false,\"overflowX\":0,\"overflowY\":0}"
+        },
+        {
+          "name": "360×640 重开按钮可用且状态/血条重置（幼苗/1 格/100 血）",
+          "pass": true,
+          "detail": "{\"timeLeft\":59.95,\"score\":0,\"bars\":[[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1],[\"幼苗\",1]]}"
+        },
+        {
+          "name": "360×640 无 pageerror",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "360×640 无 console error",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "360×640 无 4xx/5xx 响应",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "360×640 无失败网络请求",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "issues": [],
+      "screenshots": [
+        "tests/screenshots/menu-360x640.png",
+        "tests/screenshots/gameplay-360x640.png",
+        "tests/screenshots/result-360x640.png"
+      ],
+      "console": {
+        "errors": [],
+        "warnings": [],
+        "pageErrors": [],
+        "badResponses": [],
+        "requestFailures": [],
+        "logCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+publish/
+.tmp/
+release/
+tools/out/
+tests/screenshots/failure-*.png
+tests/run.log
+tests/vite-5180.log
+tests/*.log
+*.tmp
+.DS_Store
+Thumbs.db

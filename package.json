@@ -1,0 +1,24 @@
+{
+  "name": "gaishi-xiaoji-farm-guardian",
+  "private": true,
+  "version": "2.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test:sim": "node tools/sim-test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:v2": "node tools/e2e-v2.mjs",
+    "test:balance": "node tools/balance-test.mjs",
+    "test:portrait": "node tools/portrait-check.mjs",
+    "test:release": "node tools/release-check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "playwright-core": "^1.49.0"
+  }
+}
