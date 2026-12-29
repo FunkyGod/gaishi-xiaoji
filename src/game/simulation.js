@@ -72,11 +72,20 @@ export class GameSimulation {
     this.events = [];
     this.animClock = 0;
     this.nextBugId = 1;
+    this.pendingShield = 0;
     this.reset('menu');
+  }
+
+  // 可选奖励：为下一局准备一次护盾（可由平台奖励入口调用）。默认 0，不影响主玩法。
+  grantShieldForNextRun(count = 1) {
+    const n = Math.max(0, Math.floor(Number(count) || 0));
+    this.pendingShield = Math.min(2, this.pendingShield + n);
+    return this.pendingShield;
   }
 
   reset(mode = 'menu') {
     this.mode = mode;
+    this.shieldCharges = 0;
     this.timeLeft = GAME_DURATION;
     this.score = 0;
     this.combo = 0;
@@ -143,12 +152,16 @@ export class GameSimulation {
 
   start() {
     this.reset('playing');
-    this.emit({ type: 'start' });
+    if (this.pendingShield > 0) {
+      this.shieldCharges = this.pendingShield;
+      this.pendingShield = 0;
+    }
+    this.emit({ type: 'start', shieldCharges: this.shieldCharges });
   }
 
   restart() {
     this.reset('playing');
-    this.emit({ type: 'start' });
+    this.emit({ type: 'start', shieldCharges: this.shieldCharges });
   }
 
   pause() {
@@ -494,6 +507,18 @@ export class GameSimulation {
   damagePlant(index, amount, bug) {
     const plant = this.plants[index];
     if (!plant || !plant.alive) return;
+    if (this.shieldCharges > 0 && amount > 0) {
+      // 自愿广告奖励护盾：抵挡一次虫咬并消耗一层
+      this.shieldCharges -= 1;
+      this.emit({
+        type: 'shieldBlock',
+        index,
+        remaining: this.shieldCharges,
+        x: plant.x,
+        z: plant.z,
+      });
+      return;
+    }
     plant.hp -= amount;
     plant.hitFlash = 0.22;
     plant.lastHitAt = this.animClock;
@@ -1023,6 +1048,8 @@ export class GameSimulation {
       maxCombo: this.maxCombo,
       fury: this.fury,
       furyActive: this.furyActive,
+      shieldCharges: this.shieldCharges,
+      pendingShield: this.pendingShield,
       kills: this.kills,
       plants: this.plants.map((p) => this.plantState(p)),
       bugs: this.bugs.map((b) => ({

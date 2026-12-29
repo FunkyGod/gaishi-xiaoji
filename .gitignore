@@ -4,6 +4,7 @@ publish/
 .tmp/
 release/
 tools/out/
+dist-taptap/
 tests/screenshots/failure-*.png
 tests/run.log
 tests/vite-5180.log

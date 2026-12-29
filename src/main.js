@@ -381,6 +381,10 @@ function handleEvents(events) {
         setModeUI('playing');
         audio.startBgm();
         showHudTip();
+        if (ev.shieldCharges > 0) {
+          showToast('护盾生效：可抵挡一次虫咬！', 'ready', 2200);
+        }
+        window.dispatchEvent(new CustomEvent('gaishi:run-start', { detail: { shield: ev.shieldCharges || 0 } }));
         break;
       case 'pause':
         pauseScoreEl.textContent = String(sim.score);
@@ -426,6 +430,12 @@ function handleEvents(events) {
           const multText = ev.mult > 1 ? ` 倍率 ×${ev.mult.toFixed(1)}` : '';
           showToast(`连击 ×${ev.combo}！${multText}`, 'gold', 950);
         }
+        break;
+      }
+      case 'shieldBlock': {
+        showToast('护盾抵挡了一次虫咬！', 'ready', 1600);
+        spawnFloat({ x: ev.x, y: 1.35, z: ev.z }, '护盾抵挡', 'gold', 0, -6);
+        window.dispatchEvent(new CustomEvent('gaishi:shield-block', { detail: { remaining: ev.remaining || 0 } }));
         break;
       }
       case 'plantHit': {
@@ -874,6 +884,19 @@ function handleResize() {
 window.addEventListener('resize', handleResize);
 window.addEventListener('orientationchange', () => setTimeout(handleResize, 140));
 if (window.visualViewport) window.visualViewport.addEventListener('resize', handleResize);
+
+// ---------- 可选奖励桥接（仅当外部奖励入口加载时使用，默认不显示任何入口） ----------
+window.__GAISHI_REWARD_BRIDGE__ = {
+  grantShield(count = 1) {
+    return sim.grantShieldForNextRun(count);
+  },
+  getShieldPending() {
+    return sim.pendingShield;
+  },
+  isShieldActive() {
+    return sim.shieldCharges;
+  },
+};
 
 // ---------- 调试接口 ----------
 window.__GAISHI_DEBUG__ = {

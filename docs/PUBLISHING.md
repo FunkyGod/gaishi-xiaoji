@@ -10,7 +10,7 @@
 | 平台 | 状态 | 作品 ID / 版本 | 线上链接 / 审核回执 | 产物与备注 |
 | --- | --- | --- | --- | --- |
 | TapTap Play（社区版） | ✅ 已上线 | game id `u-e868s2j3y3`，code `w2fjgf`，快照 `22c1f84606cd291905d6` | https://play.taptap.com/p/w2fjgf-gaishi-xiaoji （浏览器实测页面加载、标题正确） | `publish/taptap-play/`（23 文件，1,018,301 B）；`check_game` 0 block、2 warn（`config.no_demo`、`code.local_storage`，桥接层已提供 feedStore shim）；首屏预下载估算 458,568 B；无头 390×844 / 320×568 全流程通过 |
-| TapTap 开发者平台 | 🚧 资料/包体/素材已备齐，提审被平台额度拒绝 | app_id `1222025`，资料版本 `V-20261227`（version_id / audit 基线 `1611033`）；H5 version `1016573`、H5 package `397348`、artifact `451009` | 资料页 https://developer.taptap.cn/v3/588792/app/1222025/store/update ；`submit-review` 返回 422：「发布额度不足：滚动 168 小时最多首次发布 10 款，请调整发布安排」（log_id `7d14f701-3a4f-48d8-8f81-4904ef161d41`） | H5 包 `publish/taptap-platform/gaishi-xiaoji-h5.zip`（345,051 B，6 条目，根目录 `gaishi-xiaoji/index.html`，sha256 `f5f5e1951ac8af0635be3b08e5a07fd8fa2c34d7641e8fa00152d96879a25b64`）；素材：图标 asset `1837171`、横版宣传图 asset `1837174`、方图 asset `1837176`、6 张 780×1688 实机截图 asset `1837178/1837181/1837182/1837183/1837186/1837189`、25.8s 780×1688 实机录屏 videoId `6370653`；隐私声明 audit `49972` 审核中；AI 接入声明 audit `544876` 审核中；适龄 8+ audit `544873` 自动通过；`precheck-review` passed、blockers=[] |
+| TapTap 开发者平台 | 🚧 可选激励视频已接入，草稿已更新，提审仍被平台额度拒绝 | app_id `1222025`，资料版本 `V-20261227`（version_id / audit 基线 `1611033`）；H5 version `1055659`、H5 package `418663`、artifact `474032`（广告接入版） | 资料页 https://developer.taptap.cn/v3/588792/app/1222025/store/update ；`miniapp_ad_enabled=true`、广告位 `selected_space_id=1065042`（active）；`precheck-review` passed、blockers=[]；`submit-review` 返回 422：「发布额度不足：滚动 168 小时最多首次发布 10 款，请调整发布安排」（log_id `d7849dcd-355f-407c-8c52-8003b9b97acc`） | H5 包 `publish/taptap-platform/gaishi-xiaoji-h5.zip`（349,996 B，7 条目，根目录 `gaishi-xiaoji/index.html`，sha256 `006573443e142c4a001a588301a39be6f7a13bc7994dc43f69f3b287d80aaaf4`；含 `taptap-ad.js` 可选激励视频入口）；素材：图标 asset `1837171`、横版宣传图 asset `1837174`、方图 asset `1837176`、6 张 780×1688 实机截图 asset `1837178/1837181/1837182/1837183/1837186/1837189`、25.8s 780×1688 实机录屏 videoId `6370653`；隐私声明 audit `49972` 审核中；AI 接入声明 audit `544876` 审核中；适龄 8+ audit `544873` 自动通过；未上线、无线上收益 |
 | 小红书小工具 | ✅ 已发布 | appId `6b31278afae1a5001592cc7b`，version `1.0.0`，status `2`「已发布」，rejectReason 为空；预览 appId `6b312789f739ae0015d533e0` | 预览二维码 `publish/xiaohongshu-publish/preview-qr.png`；预览链接 `xhsdiscover://miniTool/6b312789f739ae0015d533e0_develop?xhsMpScreenMode=full` | `publish/gaishi-xiaoji-xhs-1.0.0.zip`（345,659 B，6 文件，根目录 `index.html`，md5 `189d6d2e4725396a4a47efad5103de0c`，sha256 `da2aa43d650d188d0486d963bc0a88fc885f4a8d5b08307cb859d3c0f9b96eb1`）；`audit_artifact.py` PASS（6 文件，0 warning）；无头 390×844 / 320×568 全流程通过；已按用户授权直接 `submit --confirm` 送审（不再等待扫码确认） |
 | 抖音小站 | ✅ 已投稿·审核中 | task_id `7723983035657440063`，app_id `ttd542a3ff4a6ad4a221`，版本 `0.0.1` | 作品页 https://creator.douyin.com/doubridge/?task_id=7723983035657440063 ；CLI `status` 回读 `publish_status=2`「已投稿」，`published_at=2026-12-27T15:36:18.563Z` | 适配工程 `publish/douyin/`；最终 ZIP 523,126 B，sha256 `66533a72782189fe636ddf455fad413cff1584a065fc5941f9ae09bb68106455`；封面 `publish/materials/cover-900x1200.jpg`；首屏 `publish/douyin-verify/final-actions/dpr-1-feed-first-screen.png`；`check` 0 error / 10 warn；最终 ZIP 双 DPR 操作自检（5 步）与 Feed↔详情往返、详情冷启动全部 passed；首屏样式校验 stage 3 通过；门户确认协议并点击「发布到抖音」 |
 | Cloudflare Pages | ✅ 已部署 | 项目 `gaishi-xiaoji`，部署 `21717a42-a579-4299-8fb0-9fffb47ff1e5`（short `21717a42`）；发布记录提交 `f60b342` 自动重建部署 `6a5bd01b-bb1f-4e65-a236-70a3a7933206`（short `6a5bd01b`，success） | https://gaishixiaoji.funkygod.vip/ ＋ https://gaishi-xiaoji.pages.dev/ （浏览器实测标题《盖世小鸡 · 珍植保卫战》与开始界面正常） | 连接 GitHub `FunkyGod/gaishi-xiaoji` `main` 自动构建（`npm run build` → `dist`，`NODE_VERSION=22`）；clone/build/deploy 各阶段 success；CNAME `gaishixiaoji` → `gaishi-xiaoji.pages.dev`（proxied，record `3fcd9be32d7d265b490ee0e4af899577`）；自定义域 `gaishixiaoji.funkygod.vip` 已生效 |
@@ -46,19 +46,28 @@
 ### 2. TapTap 开发者平台
 
 - 新游戏：`app create` → app_id `1222025`（category `casual`，package_type `h5`，is_level=false，适龄 8，author_name `FunkyGod`）。
-- H5 包：`publish/taptap-platform/gaishi-xiaoji-h5.zip`（345,051 B，6 条目，根目录唯一 `gaishi-xiaoji/`，入口 `gaishi-xiaoji/index.html`，预检 violations=[] warnings=[]，`screen_orientation=1`）；使用压缩 WebP 资源并保留 `THIRD_PARTY_NOTICES.txt`；上传回执 `h5VersionId=1016573`、`h5PackageId=397348`、`artifactId=451009`；`select-package` 绑定 main 槽位成功（revision/version_id `1611033`）。
+- H5 包（2026-12-29 广告接入版）：`publish/taptap-platform/gaishi-xiaoji-h5.zip`（349,996 B，7 条目，根目录唯一 `gaishi-xiaoji/`，入口 `gaishi-xiaoji/index.html`，预检 violations=[] warnings=[]，`screen_orientation=1`）；使用压缩 WebP 资源并保留 `THIRD_PARTY_NOTICES.txt`；上传回执 `h5VersionId=1055659`、`h5PackageId=418663`、`artifactId=474032`；`select-package` 绑定 main 槽位成功（revision/version_id `1611033`）。旧版 `h5VersionId=1016573`、`h5PackageId=397348`、`artifactId=451009`（345,051 B，6 条目，sha256 `f5f5e1951ac8af0635be3b08e5a07fd8fa2c34d7641e8fa00152d96879a25b64`）保留在包体列表，不再绑定 main。
 - 素材上传与回填（`app save-changes` 四批共 13 字段，`stale=[]`）：
   - 图标 asset `1837171`；横版宣传图 asset `1837174`；方图宣传图 asset `1837176`；
   - 实机截图 6 张 asset `1837178 / 1837181 / 1837182 / 1837183 / 1837186 / 1837189`；
   - 实机录屏 videoId `6370653`（`gameplay_demo_video`）。
-- 资料：简介（60 秒竖屏 3D 农场守护、五株珍植、功夫旋风、本地最高分）；开发者的话（玩法与边界，无引导评价/评论表述）；首页推荐素材 `BANNER_4`；推荐语「拖动功夫小鸡，守住五株珍植！」；Android/iOS 发布状态均为「正式上线」；`miniapp_ad_enabled=false`（小游戏广告关闭）。
+- 资料：简介（60 秒竖屏 3D 农场守护、五株珍植、功夫旋风、本地最高分）；开发者的话（玩法与边界，无引导评价/评论表述；2026-12-29 因接入可选激励视频，将「无广告」更新为「含玩家自愿观看的激励视频（每日免费护盾，不影响正常游玩与免费内容）」）；首页推荐素材 `BANNER_4`；推荐语「拖动功夫小鸡，守住五株珍植！」；Android/iOS 发布状态均为「正式上线」；`miniapp_ad_enabled=true`（2026-12-29 开启，回读确认）。
 - 资质：
   - 隐私声明：游戏无联网、无第三方 SDK、无账号，仅 `localStorage` 保存最高分与音效设置，按实际声明「不处理个人信息」；`save-mini-app-no-processing-draft` 保存 audit `49972`；`prepare-privacy-scan`（version_id `1016573`）返回 `state_partial`（limitation `alias_limit`）、report_key `3648e21b8e7f6b6ba2053c7b8bc0e35399add7e5747b6af2895f1200dcaff730`，人工复核确认包内无网络请求；`submit-privacy-review` 成功，状态 `reviewing`。
   - AI 接入声明：`provide_aigc_service=false`（游戏内未接入生成式 AI 服务；主视觉/美术素材在开发阶段由 AI 辅助生成并逐张目检，按平台口径仅开发期使用 AI 制作素材/代码不算接入）；保存并提交 audit `544876`，状态 `reviewing`。
   - 适龄分级：8+；保存并提交 audit `544873`，`review_outcome=auto_approved`，已生效。
   - 资质判断事实：`is_internet_required=false`、`has_in_app_purchase=false`、`has_ip_authorization=false`、`release_intent=launch`、`package_types=["h5"]`。
-- 预检与提审：`prepare-review-snapshot` → `status=ready`；`precheck-review` → `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`（仅提醒资质审核中/事实未确认）；`submit-review --yes`（release_schedule immediate）被平台拒绝：『当前状态不允许本次操作（发布额度不足：滚动 168 小时最多首次发布 10 款，请调整发布安排）』。**该阻塞为账号级首次发布额度，不是资料或素材问题；资料、包体、素材、适龄已就绪，隐私与 AI 声明审核中，待额度恢复后重提即可。**
+- 预检与提审：`prepare-review-snapshot` → `status=ready`；`precheck-review` → `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`（仅提醒资质审核中/事实未确认）；`submit-review --yes`（release_schedule immediate）被平台拒绝：『当前状态不允许本次操作（发布额度不足：滚动 168 小时最多首次发布 10 款，请调整发布安排）』（2026-12-29 最新 log_id `d7849dcd-355f-407c-8c52-8003b9b97acc`）。**该阻塞为账号级首次发布额度，不是资料或素材问题；资料、包体、素材、适龄已就绪，隐私与 AI 声明审核中，待额度恢复后重提即可。**
 - 资料页：https://developer.taptap.cn/v3/588792/app/1222025/store/update
+
+#### 2.1 可选激励视频（仅 TapTap 开发者平台 H5，2026-12-29）
+
+- 官方依据：`taptap-cli development docs ads`、`taptap-cli development docs /dev/api/ad/tap.createRewardedVideoAd/`、`taptap-cli development docs /dev/engine/h5-adaptation/`、`taptap-cli development integrate ads --check --app-id 1222025 --dev-id 588792`、`taptap-cli development template ad-manager`。H5 宿主自动注入 `window.tap`，无需引入外部 SDK；激励视频必须玩家主动点击，仅 `onClose` 回调 `res.isEnded === true` 发奖。
+- 广告配置：`game-service ad-config get` 与 `development integrate ads --check` 均返回 `active`、`selected_space_id=1065042`、`ad_spaces=1065044(横屏)/1065042(竖屏)`；`app_publish_status=unpublished`、草稿 `V-20261227` `review_status=draft`。
+- 入口与奖励：H5 包 `taptap-ad.js` 仅在检测到 `window.tap.createRewardedVideoAd` 时在开始界面渲染「看视频领今日护盾（自愿）」按钮；每日 1 次，完整观看后获得下一局一次护盾（抵挡一次虫咬），失败/取消/无填充/无 SDK 不展示入口或静默降级，不自动弹广告、不阻断游玩；主版本与其它平台包不含该脚本与广告调用。
+- 真实广告代码进包：`gaishi-xiaoji/taptap-ad.js`（12,668 B）已进入新 H5 zip，代码调用 `tap.createRewardedVideoAd({adUnitId:'1065042',orientation:'portrait'})`，经 `load()->show()->onClose/isEnded` 发奖并处理 `onError`；`gaishi-xiaoji/index.html` 引入 `./taptap-ad.js`；主 bundle 含奖励桥接与护盾逻辑。
+- 平台开关：`get-module package` 读取 `miniapp_ad_enabled` 当前值 `false`，`save-changes` 以 expected `false` 写入 `true`（`updated_fields=[miniapp_ad_enabled, developer_message]`、`stale=[]`、revision/version_id `1611033`），回读 `current_value=true`。
+- 本地验证：无 SDK 时无广告入口且 390×844 / 320×568 全流程 PASS；模拟 SDK 验证提前退出不发奖、完整观看发奖并进入下一局、护盾抵挡一次虫咬后消耗、load 报错降级且游戏仍可开始；`taptap-play`、小红书、抖音包与冻结 `release/` 包 sha256 均未变化。
 
 ### 3. 小红书小工具
 
@@ -149,3 +158,13 @@
 - 抖音小站：task `7723983035657440063` 仍处理成功/已投稿（0.0.1）。
 - TapTap 开发者平台：app `1222025` `V-20261227` 仍 `draft`「未发布」，18:00 再次 `submit-review` 仍被拒 422「发布额度不足：滚动 168 小时最多首次发布 10 款」`log_id=38d641d3-7069-4fd5-b2af-74203b76f204`（预检 passed、blockers=[]）。
 - TapTap Play、Cloudflare Pages（gaishixiaoji.funkygod.vip）、GitHub 均 HTTP 200。
+
+### 2026-12-29 21:57（北京时间）TapTap 开发者平台可选激励视频接入
+
+- 构建：新增独立构建 `node tools/build_taptap_platform.mjs`（`vite.taptap.config.js` + `tools/package_taptap_h5.py`），仅 TapTap 平台 H5 包注入 `src/taptap-ad.js` 与护盾奖励；其它平台包未重建。
+- 包体：`publish/taptap-platform/gaishi-xiaoji-h5.zip` 349,996 B，7 条目，sha256 `006573443e142c4a001a588301a39be6f7a13bc7994dc43f69f3b287d80aaaf4`；上传得到 `h5VersionId=1055659`、`h5PackageId=418663`、`artifactId=474032`，`select-package` 绑定 main 成功并回读 `current_bindings=[{package_id:'1055659',slot:'main'}]`。
+- 开关：`miniapp_ad_enabled` 从 `false` 改为 `true`（expected `false`，`stale=[]`，回读 `true`）；开发者的话同步去除「无广告」旧表述，改为说明自愿激励视频。
+- 广告位与状态：`ad-config` 返回 `selected_space_id=1065042`、`status=active`、`ad_spaces=1065044/1065042`；`development integrate ads --check` `check_status=completed`；应用仍 `unpublished`，草稿 `V-20261227` `draft`（未上线，无线上收益）。
+- 预检：`precheck-review` `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`，仅 1 条 `QUALIFICATION_FACTS_UNCONFIRMED(has_ai_content)` 提醒。
+- 提审：`submit-review --yes` 仍被平台 422 拒绝（发布额度不足：滚动 168 小时最多首次发布 10 款，log_id `d7849dcd-355f-407c-8c52-8003b9b97acc`）；草稿保留，待额度恢复后重提。
+- 线上现状：未发布上线，广告不产生线上收益，不宣称已生效或已有收益。
