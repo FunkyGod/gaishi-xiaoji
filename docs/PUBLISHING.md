@@ -168,3 +168,8 @@
 - 预检：`precheck-review` `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`，仅 1 条 `QUALIFICATION_FACTS_UNCONFIRMED(has_ai_content)` 提醒。
 - 提审：`submit-review --yes` 仍被平台 422 拒绝（发布额度不足：滚动 168 小时最多首次发布 10 款，log_id `d7849dcd-355f-407c-8c52-8003b9b97acc`）；草稿保留，待额度恢复后重提。
 - 线上现状：未发布上线，广告不产生线上收益，不宣称已生效或已有收益。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《盖世小鸡·珍植保卫战》TapTap 开发者平台 app 1222025 草稿 V-20261227（1611033，广告开关 true、代码入包、预检 passed）07:35 再次 submit-review 仍被额度 422 拒（log_id 6194ee15-b286-4ab9-9642-140044490a6c）；其它平台无变化。
