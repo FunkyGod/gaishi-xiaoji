@@ -12,7 +12,8 @@
     "test:v2": "node tools/e2e-v2.mjs",
     "test:balance": "node tools/balance-test.mjs",
     "test:portrait": "node tools/portrait-check.mjs",
-    "test:release": "node tools/release-check.mjs"
+    "test:release": "node tools/release-check.mjs",
+    "postbuild": "node tools/adsense-site.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"
